@@ -1,0 +1,48 @@
+References,Qty,Value,Footprint,Manufacturer,MPN,Status
+"C1,C2,C3,C4,C5,C6,C7,C8,C9,C11,C13,C16,C19,C22,C25,C26",16,100n,Capacitor_SMD:C_0805_2012Metric,Murata,GRM21BR71H104KA01L,Confirm stock
+"C10,C18",2,220u/35V,Capacitor_THT:CP_Radial_D10.0mm_P5.00mm,Panasonic,EEU-FR1V221,Confirm stock
+"C12,C15",2,10u,Capacitor_SMD:C_1210_3225Metric,Murata,GRM32ER71H106KA12L,Confirm stock
+"C14,C21",2,100u/10V,Capacitor_THT:CP_Radial_D5.0mm_P2.00mm,Panasonic,EEU-FR1A101,Confirm stock
+"C17,C20",2,470u/10V,Capacitor_THT:CP_Radial_D8.0mm_P3.50mm,Panasonic,EEU-FR1A471,Confirm stock
+C23,1,33p,Capacitor_SMD:C_0603_1608Metric,Murata,GRM1885C1H330JA01D,Confirm stock
+C24,1,10p,Capacitor_SMD:C_0603_1608Metric,Murata,GRM1885C1H100JA01D,Confirm stock
+"C32,C33",2,1u,Capacitor_SMD:C_0603_1608Metric,Murata,GRM188R71C105KA12D,Confirm stock
+"D1,D3",2,SS54,Diode_SMD:D_SMC,Vishay,SS54-E3/57T,Confirm stock
+D2,1,SMBJ16CA,Diode_SMD:D_SMB,Littelfuse,SMBJ16CA,Confirm stock
+F1,1,4A TBC,Fuse:Fuse_Littelfuse-NANO2-451_453,Littelfuse,0451004.MRL,Verify rating
+J1,1,LOAD IN,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",Phoenix Contact,1727010,Confirm stock
+J2,1,LEFT,Connector_PinSocket_2.54mm:PinSocket_1x15_P2.54mm_Vertical,Samtec,SSQ-115-03-G-S,Confirm stock
+J3,1,RIGHT,Connector_PinSocket_2.54mm:PinSocket_1x15_P2.54mm_Vertical,Samtec,SSQ-115-03-G-S,Confirm stock
+J4,1,DS18B20,Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical,JST,B3B-XH-A(LF)(SN),Confirm stock
+J5,1,VL53L0X,Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical,JST,B4B-XH-A(LF)(SN),Confirm stock
+J6,1,SSD1306,Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical,JST,B4B-XH-A(LF)(SN),Confirm stock
+J7,1,TDS,Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical,JST,B3B-XH-A(LF)(SN),Confirm stock
+J8,1,TURB,Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical,JST,B3B-XH-A(LF)(SN),Confirm stock
+J9,1,SG90,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,Samtec,TSW-103-07-G-S,Confirm stock
+J10,1,VIN LINK,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,Samtec,TSW-102-07-G-S,Confirm stock
+J13,1,SIM800L L,Connector_PinSocket_2.54mm:PinSocket_1x06_P2.54mm_Vertical,Samtec,SSQ-106-03-G-S,Confirm stock
+J14,1,SIM800L R,Connector_PinSocket_2.54mm:PinSocket_1x06_P2.54mm_Vertical,Samtec,SSQ-106-03-G-S,Confirm stock
+L1,1,33uH,Inductor_SMD:L_Bourns_SRR1260,Bourns,SRR1260-330M,Confirm stock
+"R1,R2,R3",3,4k7,Resistor_SMD:R_0805_2012Metric,Yageo,RC0805FR-074K7L,Confirm stock
+"R4,R5",2,2k2,Resistor_SMD:R_0805_2012Metric,Yageo,RC0805FR-072K2L,Confirm stock
+"R6,R8",2,13k,Resistor_SMD:R_0805_2012Metric,Yageo,RT0805BRD0713KL,Confirm stock
+"R7,R9,R11",3,10k,Resistor_SMD:R_0805_2012Metric,Yageo,RT0805BRD0710KL,Confirm stock
+R10,1,68k,Resistor_SMD:R_0805_2012Metric,Yageo,RT0805BRD0768KL,Confirm stock
+R12,1,100,Resistor_SMD:R_0805_2012Metric,Yageo,RC0805FR-07100RL,Confirm stock
+R13,1,100k,Resistor_SMD:R_0805_2012Metric,Yageo,RC0805FR-07100KL,Confirm stock
+R14,1,2k26,Resistor_SMD:R_0805_2012Metric,Yageo,RT0805BRD072K26L,Confirm stock
+R15,1,1k,Resistor_SMD:R_0805_2012Metric,Yageo,RT0805BRD071KL,Confirm stock
+SW1,1,GSM RESET,Button_Switch_THT:SW_PUSH_6mm_H4.3mm,Omron,B3F-1000,Confirm stock
+TP1,1,SENSE1,TestPoint:TestPoint_Pad_D1.5mm,PCB,Copper pad,PCB copper
+TP2,1,SENSE2,TestPoint:TestPoint_Pad_D1.5mm,PCB,Copper pad,PCB copper
+TP3,1,SENSE3,TestPoint:TestPoint_Pad_D1.5mm,PCB,Copper pad,PCB copper
+TP4,1,BUS,TestPoint:TestPoint_Pad_D1.5mm,PCB,Copper pad,PCB copper
+TP5,1,5V,TestPoint:TestPoint_Pad_D1.5mm,PCB,Copper pad,PCB copper
+TP6,1,3V3,TestPoint:TestPoint_Pad_D1.5mm,PCB,Copper pad,PCB copper
+TP7,1,VBAT,TestPoint:TestPoint_Pad_D1.5mm,PCB,Copper pad,PCB copper
+TP8,1,GND,TestPoint:TestPoint_Pad_D1.5mm,PCB,Copper pad,PCB copper
+U1,1,TMUX1511,Package_SO:TSSOP-14_4.4x5mm_P0.65mm,Texas Instruments,TMUX1511PWR,Confirm stock
+"U2,U3",2,R-78B5.0-2.0,Converter_DCDC:Converter_DCDC_RECOM_R-78B-2.0_THT,RECOM,R-78B5.0-2.0,Confirm stock
+U4,1,LM2596S-ADJ,Package_TO_SOT_SMD:TO-263-5_TabPin3,Texas Instruments,LM2596S-ADJ/NOPB,Confirm stock
+U6,1,TXU0202,Pond:TXU0202_DCU0008A,Texas Instruments,TXU0202DCUR,Confirm stock
+U7,1,TLV75528,Package_TO_SOT_SMD:SOT-23-5,Texas Instruments,TLV75528PDBVR,Confirm stock
